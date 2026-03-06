@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ropa para Niños</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niños</title>
+</head>
+<body>
+    <h2 class="titulo-seccion">Seccion Niños</h2>
+    <div class="contenedor-productos">
+        <div class="producto">
+            <img src="../imagenes/1_shoNO.jpg" alt="Short niño">
+            <h3>Short Niño</h3>
+
+            <p><strong>Tallas: </strong>Chica, Mediana, Grande</p>
+            <p><strong>Precio Unitario: </strong>$300.00</p>
+            <p><strong>Descuento: </strong>20%</p>
+            <button onclick="mostrarInput('prod1')">Calcular</button>
+        
+        
+    <div id="prod1" class="zona-calculo">
+            
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad1" min="1">
+        <button onclick="calcularTotal(300,0.20,'cantidad1','resultado1')">Aceptar</button>  
+        <p id="resultado1"></p>
+    </div>
+    </div>
+<!-------------------------------------------->
+    <div class="producto">
+        <img src="../imagenes/1_plaNO.jpg" alt="Playera niño">
+        <h3>Playera Niño</h3>
+
+        <p><strong>Tallas: </strong>Chica, Mediana, Grande</p>
+        <p><strong>Precio Unitario: </strong>$200.00</p>
+        <p><strong>Descuento: </strong>10%</p>
+        <button onclick="mostrarInput('prod2')">Calcular</button>
+        
+    <div id="prod2" class="zona-calculo">
+            
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad2" min="1">
+        <button onclick="calcularTotal(300,0.20,'cantidad2','resultado2')">Aceptar</button>  
+        <p id="resultado2"></p>
+    </div>
+    </div>
+</div>    
+<script src="../javascript/script.js"></script>
+</body>
+</html>

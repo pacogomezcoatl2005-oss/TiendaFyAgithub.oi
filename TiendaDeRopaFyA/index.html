@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Ropa FyA</title>
+    <link rel = "stylesheet" href="css/estilos.css">
+    
+</head>
+<body>
+
+        <header>
+            <h1>Tienda de Ropa FyA</h1>
+        </header>
+
+        <nav>
+            <label for="menuCategorias"><strong>Seleccione una Categoria:</strong> </label>
+            <select id="menuCategorias" onchange="cargarPagina()">
+                <option value="">-- Seleccione una Opcion --</option>
+                <option value="ninos">Niños</option>
+                <option value="ninas">Niñas</option>
+                <option value="adol_hombre">Adolescentes Hombre</option>
+                <option value="adol_mujer">Adolescente Mujer</option>
+                <option value="hombre">Hombre</option>
+                <option value="mujer">Mujeres</option>
+                <option value="mas">Mascotas</option>
+
+            </select>
+
+        </nav>
+
+        <hr>
+
+        <section>
+            <iframe id="contenido" width="100%" height="600px" style="border:none;"></iframe>            
+        </section>
+
+<!-- Vinculamos el archivo JS-->
+        <script src="javascript/script.js">
+    </script>    
+</body>
+</html>
